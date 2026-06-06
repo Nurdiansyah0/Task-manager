@@ -1,0 +1,145 @@
+.container {
+  background-color: var(--card-bg);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.table th {
+  padding: 16px;
+  background-color: var(--status-todo-bg);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--secondary);
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid var(--border);
+}
+
+.row {
+  border-bottom: 1px solid var(--border);
+  transition: background-color 0.2s;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.row:hover {
+  background-color: var(--status-todo-bg);
+}
+
+.table td {
+  padding: 16px;
+  vertical-align: middle;
+}
+
+.titleCell {
+  max-width: 400px;
+}
+
+.taskTitle {
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+.taskDesc {
+  font-size: 0.8125rem;
+  color: var(--secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-top: 4px;
+}
+
+.statusBadge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 9999px;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.todo {
+  background-color: var(--status-todo-bg);
+  color: var(--status-todo);
+  border-color: var(--status-todo);
+}
+
+.in-progress {
+  background-color: var(--status-in-progress-bg);
+  color: var(--status-in-progress);
+  border-color: var(--status-in-progress);
+}
+
+.done {
+  background-color: var(--status-done-bg);
+  color: var(--status-done);
+  border-color: var(--status-done);
+}
+
+.priorityDot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.dateCell {
+  font-size: 0.875rem;
+  color: var(--secondary);
+}
+
+.actionsHeader {
+  text-align: right;
+}
+
+.actionsCell {
+  text-align: right;
+}
+
+.iconBtn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--secondary);
+  font-size: 1.125rem;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.iconBtn:hover {
+  background-color: var(--border);
+  color: var(--foreground);
+}
+
+.emptyCell {
+  padding: 60px !important;
+  text-align: center;
+  color: var(--secondary);
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .table th:nth-child(4),
+  .table td:nth-child(4) {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .table th:nth-child(3),
+  .table td:nth-child(3) {
+    display: none;
+  }
+}
